@@ -1,5 +1,6 @@
 {
   "i18n": false,
+  "type": "panel",
   "items": {
     "username": {
       "type": "text",
@@ -39,7 +40,6 @@
         "zh-cn": "导 言 关键"
       }
     },
-
     "interval": {
       "type": "number",
       "newLine": true,
